@@ -519,7 +519,7 @@ dict(key="athleisure", kind="k1", lang="de", path="/de/stile/athleisure/",
 <h3>Vom Training in den Alltag</h3>
 <p>Der praktische Kern des Stils ist, dass du nicht umziehen musst. Plane deshalb ein Teil ein, das den Sportlook in Alltagskleidung verwandelt: ein Mantel, eine Lederjacke, ein großer Schal oder eine Tasche aus Leder statt Turnbeutel. Halte frische, saubere Sneaker bereit, denn genau sie entscheiden, ob das Outfit nach Fitnessstudio oder nach Stadtbummel aussieht.</p>
 <h3>Pflege der Sportteile</h3>
-<p>Funktionsstoffe halten länger, wenn du sie auf links bei niedriger Temperatur wäschst und auf Weichspüler verzichtest. Sweatstoffe bitte nicht in den Trockner, damit sie nicht einlaufen oder Knötchen bilden.</p>
+<p>Funktionsstoffe halten länger, wenn du sie auf links bei niedriger Temperatur wäschst und auf Weichspüler verzichtest. Sweatstoffe bitte nicht in den Trockner, damit sie nicht einlaufen oder Knötchen bilden. Leggings trocknen am besten liegend.</p>
 <h2>Athleisure-Teile vorher sehen</h2>
 <p>Ob dir ein Hoodie in Salbeigrün oder ein Sweatshirt in Beige besser steht, siehst du am besten an dir. Lade in Fashion Try On in Schritt 2 das Foto des Teils hoch. Die App tauscht ein Kleidungsstück pro Durchgang und behält deine Pose und den Hintergrund.</p>""",
      faq=[("Was ist Athleisure?", "Ein Modestil, der Sportkleidung wie Leggings, Jogginghosen, Hoodies und Sneaker mit Alltagsmode kombiniert."),
@@ -744,7 +744,7 @@ dict(key="neutral-outfits", kind="k2", lang="de", path="/de/farben/neutrale-farb
 
 dict(key="color-blocking", kind="k2", lang="de", path="/de/farben/color-blocking/",
      title="Color Blocking Outfits: Farben mutig kombinieren",
-     desc="Color Blocking richtig tragen: welche Farbkombinationen funktionieren, wie du große Farbflächen verteilst und mit zwei oder drei Farben einen mutigen Look baust.",
+     desc="Color Blocking richtig tragen: welche Farbkombinationen funktionieren, wie du große Farbflächen verteilst und mit zwei, drei Farben einen mutigen Look baust.",
      h1="Color Blocking: Mut zur Farbe",
      intro="Beim Color Blocking kombinierst du große, einfarbige Flächen in kräftigen Farben. Der Look ist mutig, modern und funktioniert am besten mit einem klaren Plan.",
      img="ex1-result",
@@ -787,7 +787,7 @@ dict(key="color-blocking", kind="k2", lang="de", path="/de/farben/color-blocking
 <li>Farben unterschiedlicher Sättigung, die nicht zueinander passen.</li>
 </ul>
 <h3>Color Blocking für Männer</h3>
-<p>Auch Männer können den Look gut tragen, etwa mit einem grünen Pullover zu einer blauen Hose oder einem orangefarbenen Overshirt zu Navy. Einfarbige Strickteile und Chinos in kräftigen Farben sind ein guter Einstieg.</p>
+<p>Auch Männer können den Look gut tragen, etwa mit einem grünen Pullover zu einer blauen Hose oder einem orangefarbenen Overshirt zu Navy. Einfarbige Strickteile und Chinos in kräftigen Farben sind ein guter Einstieg, dazu neutrale Schuhe.</p>
 <h2>Mutige Farben zuerst am Foto testen</h2>
 <p>Color Blocking ist der Stil, bei dem ein Probebild am meisten hilft. Mit Fashion Try On lädst du in Schritt 2 das Foto eines kräftig farbigen Teils hoch, siehst es auf deinem eigenen Foto und entscheidest dann, welche zweite Farbe dazu passt. Auf dieser Seite siehst du zum Beispiel, wie ein rotes Stufenkleid ein Outfit in Pink ersetzt.</p>""",
      faq=[("Was ist Color Blocking?", "Ein Stylingprinzip, bei dem zwei oder drei kräftige, einfarbige Teile in großen Flächen kombiniert werden."),
@@ -949,6 +949,8 @@ dict(key="ai-outfit-changer-vs-photo-editing", kind="k3", lang="de", path="/de/r
 </ul>
 <h2>Verantwortungsvoll nutzen</h2>
 <p>Egal welches Werkzeug: Bearbeite nur Fotos von dir selbst oder von Erwachsenen, die zugestimmt haben. Kennzeichne KI-Bilder, wenn du sie öffentlich teilst und Missverständnisse möglich sind, und erstelle niemals anzügliche oder herabwürdigende Bilder anderer Personen.</p>
+<h2>Für wen sich was eignet</h2>
+<p>Fotografinnen, Grafiker und Agenturen arbeiten weiter mit klassischer Bildbearbeitung, weil sie jedes Detail kontrollieren müssen. Für alle, die einfach wissen wollen, wie ihnen ein Teil, eine Farbe oder ein Stil steht, ist ein KI-Outfit-Changer der schnellere und einfachere Weg.</p>
 <h2>Beides kombinieren</h2>
 <p>Viele nutzen die Wege nacheinander: Erst mit der KI ein paar Looks ausprobieren und den besten auswählen, dann bei Bedarf Helligkeit oder Zuschnitt in einer normalen Foto-App anpassen. So bekommst du schnell ein Ergebnis und behältst trotzdem die Kontrolle über das fertige Bild.</p>""",
      faq=[("Kann KI Kleidung auf Fotos realistisch ändern?", "Ja, bei einem guten Ganzkörperfoto und einem klaren Kleidungsfoto sind die Ergebnisse oft überzeugend. Details wie Farbe oder Muster können aber abweichen."),
