@@ -2,1057 +2,1447 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://changeclothes.app/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/outfit-color-matcher/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/outfit-color-matcher/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farbkombinationen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/combinar-colores/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/associer-couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renk-kombinasyonu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/outfit-color-matcher/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/farbkombinationen/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/outfit-color-matcher/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farbkombinationen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/combinar-colores/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/associer-couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renk-kombinasyonu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/outfit-color-matcher/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/combinar-colores/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/outfit-color-matcher/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farbkombinationen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/combinar-colores/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/associer-couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renk-kombinasyonu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/outfit-color-matcher/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/associer-couleurs/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/outfit-color-matcher/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farbkombinationen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/combinar-colores/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/associer-couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renk-kombinasyonu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/outfit-color-matcher/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/renk-kombinasyonu/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/outfit-color-matcher/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farbkombinationen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/combinar-colores/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/associer-couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renk-kombinasyonu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/outfit-color-matcher/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/style-quiz/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/style-quiz/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stil-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/test-de-estilo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/test-de-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stil-testi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/style-quiz/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stil-test/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/style-quiz/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stil-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/test-de-estilo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/test-de-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stil-testi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/style-quiz/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/test-de-estilo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/style-quiz/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stil-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/test-de-estilo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/test-de-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stil-testi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/style-quiz/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/test-de-style/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/style-quiz/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stil-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/test-de-estilo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/test-de-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stil-testi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/style-quiz/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stil-testi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/style-quiz/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stil-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/test-de-estilo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/test-de-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stil-testi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/style-quiz/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/colors/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/farben/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/colores/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/couleurs/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/renkler/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/guides/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/ratgeber/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/guias/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/guides/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/rehberler/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/old-money/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/old-money/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/old-money-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/old-money/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-old-money/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/old-money-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/old-money/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/streetwear/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/streetwear/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/streetwear-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/streetwear/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/minimalist/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/minimalist/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/minimalistischer-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/minimalista/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-minimaliste/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/minimalist-giyim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/minimalist/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/boho/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/boho/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/boho-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/boho/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-boheme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/boho-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/boho/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/y2k/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/y2k/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/y2k-mode/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/y2k/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-y2k/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/y2k-modasi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/y2k/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/preppy/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/preppy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/preppy-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/preppy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-preppy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/preppy-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/preppy/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/scandinavian/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/scandinavian/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/skandinavischer-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/escandinavo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-scandinave/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/iskandinav-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/scandinavian/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/dark-academia/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/dark-academia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/dark-academia-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/dark-academia/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/coastal-style/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/coastal-style/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/coastal-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/estilo-costero/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-bord-de-mer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/sahil-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/coastal-style/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/styles/athleisure/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/athleisure/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/athleisure-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/athleisure/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/colors/color-wheel-outfits/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbkombinationen-kleidung/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/circulo-cromatico-ropa/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/cercle-chromatique-vetements/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-carki-kombin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/colors/what-goes-with-black/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-black/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-schwarz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-negro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-noir/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/siyahin-yanina-hangi-renk-gider/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-black/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/colors/what-goes-with-navy/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-dunkelblau/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-azul-marino/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-bleu-marine/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/lacivert-hangi-renkle-gider/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/colors/neutral-outfits/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/neutral-outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/neutrale-farben-kombinieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/outfits-colores-neutros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/tenues-couleurs-neutres/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/notr-renk-kombinleri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/neutral-outfits/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/colors/color-blocking/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-blocking/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/color-blocking/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/color-block/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/color-block/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-bloklama/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-blocking/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/colors/seasonal-color-analysis/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbtyp-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/colorimetria/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/colorimetrie/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/mevsimsel-renk-analizi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/guides/change-clothes-in-photo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/kleidung-auf-foto-aendern/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-en-foto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-de-vetements-sur-une-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/fotografta-kiyafet-degistirme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/ki-outfit-changer-vs-bildbearbeitung/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-con-ia-vs-photoshop/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-tenue-ia-ou-retouche-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/yapay-zeka-kiyafet-degistirici-ve-fotograf-duzenleme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/guides/find-your-personal-style/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/find-your-personal-style/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/eigenen-stil-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/encontrar-tu-estilo-personal/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/trouver-son-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kendi-tarzini-bulma/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/find-your-personal-style/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/guides/capsule-wardrobe/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/capsule-wardrobe/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/armario-capsula/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/garde-robe-capsule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kapsul-gardirop/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/old-money-look/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/old-money/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/old-money-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/old-money/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-old-money/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/old-money-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/old-money/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/streetwear/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/streetwear/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/streetwear-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/streetwear/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/minimalistischer-stil/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/minimalist/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/minimalistischer-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/minimalista/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-minimaliste/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/minimalist-giyim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/minimalist/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/boho-stil/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/boho/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/boho-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/boho/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-boheme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/boho-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/boho/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/y2k-mode/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/y2k/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/y2k-mode/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/y2k/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-y2k/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/y2k-modasi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/y2k/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/preppy-look/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/preppy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/preppy-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/preppy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-preppy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/preppy-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/preppy/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/skandinavischer-stil/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/scandinavian/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/skandinavischer-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/escandinavo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-scandinave/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/iskandinav-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/scandinavian/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/dark-academia/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/dark-academia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/dark-academia-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/dark-academia/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/coastal-look/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/coastal-style/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/coastal-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/estilo-costero/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-bord-de-mer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/sahil-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/coastal-style/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/stile/athleisure/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/athleisure/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/athleisure-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/athleisure/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/farben/farbkombinationen-kleidung/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbkombinationen-kleidung/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/circulo-cromatico-ropa/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/cercle-chromatique-vetements/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-carki-kombin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/farben/was-passt-zu-schwarz/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-black/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-schwarz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-negro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-noir/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/siyahin-yanina-hangi-renk-gider/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-black/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/farben/was-passt-zu-dunkelblau/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-dunkelblau/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-azul-marino/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-bleu-marine/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/lacivert-hangi-renkle-gider/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/farben/neutrale-farben-kombinieren/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/neutral-outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/neutrale-farben-kombinieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/outfits-colores-neutros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/tenues-couleurs-neutres/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/notr-renk-kombinleri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/neutral-outfits/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/farben/color-blocking/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-blocking/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/color-blocking/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/color-block/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/color-block/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-bloklama/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-blocking/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/farben/farbtyp-bestimmen/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbtyp-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/colorimetria/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/colorimetrie/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/mevsimsel-renk-analizi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/ratgeber/kleidung-auf-foto-aendern/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/kleidung-auf-foto-aendern/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-en-foto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-de-vetements-sur-une-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/fotografta-kiyafet-degistirme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/ratgeber/ki-outfit-changer-vs-bildbearbeitung/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/ki-outfit-changer-vs-bildbearbeitung/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-con-ia-vs-photoshop/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-tenue-ia-ou-retouche-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/yapay-zeka-kiyafet-degistirici-ve-fotograf-duzenleme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/ratgeber/eigenen-stil-finden/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/find-your-personal-style/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/eigenen-stil-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/encontrar-tu-estilo-personal/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/trouver-son-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kendi-tarzini-bulma/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/find-your-personal-style/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/de/ratgeber/capsule-wardrobe/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/capsule-wardrobe/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/armario-capsula/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/garde-robe-capsule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kapsul-gardirop/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/old-money/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/old-money/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/old-money-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/old-money/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-old-money/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/old-money-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/old-money/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/streetwear/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/streetwear/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/streetwear-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/streetwear/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/minimalista/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/minimalist/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/minimalistischer-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/minimalista/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-minimaliste/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/minimalist-giyim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/minimalist/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/boho/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/boho/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/boho-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/boho/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-boheme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/boho-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/boho/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/y2k/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/y2k/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/y2k-mode/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/y2k/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-y2k/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/y2k-modasi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/y2k/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/preppy/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/preppy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/preppy-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/preppy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-preppy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/preppy-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/preppy/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/escandinavo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/scandinavian/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/skandinavischer-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/escandinavo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-scandinave/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/iskandinav-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/scandinavian/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/dark-academia/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/dark-academia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/dark-academia-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/dark-academia/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/estilo-costero/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/coastal-style/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/coastal-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/estilo-costero/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-bord-de-mer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/sahil-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/coastal-style/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/estilos/athleisure/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/athleisure/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/athleisure-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/athleisure/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/colores/circulo-cromatico-ropa/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbkombinationen-kleidung/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/circulo-cromatico-ropa/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/cercle-chromatique-vetements/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-carki-kombin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/colores/que-colores-combinan-con-negro/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-black/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-schwarz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-negro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-noir/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/siyahin-yanina-hangi-renk-gider/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-black/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/colores/que-colores-combinan-con-azul-marino/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-dunkelblau/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-azul-marino/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-bleu-marine/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/lacivert-hangi-renkle-gider/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/colores/outfits-colores-neutros/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/neutral-outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/neutrale-farben-kombinieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/outfits-colores-neutros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/tenues-couleurs-neutres/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/notr-renk-kombinleri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/neutral-outfits/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/colores/color-block/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-blocking/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/color-blocking/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/color-block/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/color-block/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-bloklama/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-blocking/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/colores/colorimetria/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbtyp-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/colorimetria/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/colorimetrie/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/mevsimsel-renk-analizi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/guias/cambiar-ropa-en-foto/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/kleidung-auf-foto-aendern/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-en-foto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-de-vetements-sur-une-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/fotografta-kiyafet-degistirme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/guias/cambiar-ropa-con-ia-vs-photoshop/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/ki-outfit-changer-vs-bildbearbeitung/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-con-ia-vs-photoshop/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-tenue-ia-ou-retouche-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/yapay-zeka-kiyafet-degistirici-ve-fotograf-duzenleme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/guias/encontrar-tu-estilo-personal/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/find-your-personal-style/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/eigenen-stil-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/encontrar-tu-estilo-personal/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/trouver-son-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kendi-tarzini-bulma/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/find-your-personal-style/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/es/guias/armario-capsula/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/capsule-wardrobe/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/armario-capsula/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/garde-robe-capsule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kapsul-gardirop/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/style-old-money/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/old-money/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/old-money-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/old-money/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-old-money/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/old-money-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/old-money/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/streetwear/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/streetwear/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/streetwear/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/streetwear-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/streetwear/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/style-minimaliste/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/minimalist/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/minimalistischer-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/minimalista/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-minimaliste/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/minimalist-giyim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/minimalist/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/style-boheme/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/boho/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/boho-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/boho/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-boheme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/boho-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/boho/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/style-y2k/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/y2k/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/y2k-mode/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/y2k/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-y2k/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/y2k-modasi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/y2k/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/style-preppy/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/preppy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/preppy-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/preppy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-preppy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/preppy-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/preppy/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/style-scandinave/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/scandinavian/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/skandinavischer-stil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/escandinavo/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-scandinave/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/iskandinav-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/scandinavian/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/dark-academia/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/dark-academia/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/dark-academia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/dark-academia-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/dark-academia/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/style-bord-de-mer/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/coastal-style/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/coastal-look/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/estilo-costero/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-bord-de-mer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/sahil-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/coastal-style/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/styles/athleisure/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/athleisure/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/athleisure/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/athleisure-tarzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/athleisure/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/couleurs/cercle-chromatique-vetements/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbkombinationen-kleidung/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/circulo-cromatico-ropa/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/cercle-chromatique-vetements/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-carki-kombin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-noir/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-black/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-schwarz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-negro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-noir/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/siyahin-yanina-hangi-renk-gider/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-black/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-bleu-marine/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-dunkelblau/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-azul-marino/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-bleu-marine/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/lacivert-hangi-renkle-gider/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/couleurs/tenues-couleurs-neutres/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/neutral-outfits/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/neutrale-farben-kombinieren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/outfits-colores-neutros/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/tenues-couleurs-neutres/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/notr-renk-kombinleri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/neutral-outfits/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/couleurs/color-block/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-blocking/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/color-blocking/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/color-block/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/color-block/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-bloklama/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-blocking/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/couleurs/colorimetrie/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbtyp-bestimmen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/colorimetria/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/colorimetrie/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/mevsimsel-renk-analizi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/guides/changer-de-vetements-sur-une-photo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/kleidung-auf-foto-aendern/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-en-foto/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-de-vetements-sur-une-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/fotografta-kiyafet-degistirme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/guides/changer-tenue-ia-ou-retouche-photo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/ki-outfit-changer-vs-bildbearbeitung/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-con-ia-vs-photoshop/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-tenue-ia-ou-retouche-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/yapay-zeka-kiyafet-degistirici-ve-fotograf-duzenleme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/guides/trouver-son-style/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/find-your-personal-style/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/eigenen-stil-finden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/encontrar-tu-estilo-personal/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/trouver-son-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kendi-tarzini-bulma/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/find-your-personal-style/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/fr/guides/garde-robe-capsule/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/capsule-wardrobe/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/armario-capsula/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/garde-robe-capsule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kapsul-gardirop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/old-money-tarzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/old-money/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/old-money-look/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/old-money/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-old-money/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/old-money-tarzi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/old-money/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/streetwear-tarzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/streetwear/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/streetwear/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/streetwear/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/streetwear/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/streetwear-tarzi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/streetwear/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/minimalist-giyim/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/minimalist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/minimalistischer-stil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/minimalista/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-minimaliste/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/minimalist-giyim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/minimalist/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/boho-tarzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/boho/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/boho-stil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/boho/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-boheme/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/boho-tarzi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/boho/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/y2k-modasi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/y2k/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/y2k-mode/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/y2k/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-y2k/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/y2k-modasi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/y2k/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/preppy-tarzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/preppy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/preppy-look/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/preppy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-preppy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/preppy-tarzi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/preppy/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/iskandinav-tarzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/scandinavian/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/skandinavischer-stil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/escandinavo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-scandinave/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/iskandinav-tarzi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/scandinavian/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/dark-academia-tarzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/dark-academia/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/dark-academia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/dark-academia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/dark-academia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/dark-academia-tarzi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/dark-academia/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/sahil-tarzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/coastal-style/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/coastal-look/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/estilo-costero/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/style-bord-de-mer/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/sahil-tarzi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/coastal-style/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/stiller/athleisure-tarzi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/styles/athleisure/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/stile/athleisure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/estilos/athleisure/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/styles/athleisure/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/stiller/athleisure-tarzi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/styles/athleisure/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/renkler/renk-carki-kombin/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbkombinationen-kleidung/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/circulo-cromatico-ropa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/cercle-chromatique-vetements/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-carki-kombin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-wheel-outfits/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/renkler/siyahin-yanina-hangi-renk-gider/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-black/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-schwarz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-negro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-noir/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/siyahin-yanina-hangi-renk-gider/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-black/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/renkler/lacivert-hangi-renkle-gider/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/was-passt-zu-dunkelblau/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/que-colores-combinan-con-azul-marino/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/quelle-couleur-avec-du-bleu-marine/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/lacivert-hangi-renkle-gider/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/what-goes-with-navy/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/renkler/notr-renk-kombinleri/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/neutral-outfits/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/neutrale-farben-kombinieren/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/outfits-colores-neutros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/tenues-couleurs-neutres/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/notr-renk-kombinleri/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/neutral-outfits/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/renkler/renk-bloklama/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/color-blocking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/color-blocking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/color-block/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/color-block/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/renk-bloklama/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/color-blocking/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/renkler/mevsimsel-renk-analizi/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/farben/farbtyp-bestimmen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/colores/colorimetria/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/couleurs/colorimetrie/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/renkler/mevsimsel-renk-analizi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/colors/seasonal-color-analysis/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/rehberler/fotografta-kiyafet-degistirme/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/kleidung-auf-foto-aendern/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-en-foto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-de-vetements-sur-une-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/fotografta-kiyafet-degistirme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/change-clothes-in-photo/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/rehberler/yapay-zeka-kiyafet-degistirici-ve-fotograf-duzenleme/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/ki-outfit-changer-vs-bildbearbeitung/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/cambiar-ropa-con-ia-vs-photoshop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/changer-tenue-ia-ou-retouche-photo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/yapay-zeka-kiyafet-degistirici-ve-fotograf-duzenleme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/ai-outfit-changer-vs-photo-editing/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/rehberler/kendi-tarzini-bulma/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/find-your-personal-style/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/eigenen-stil-finden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/encontrar-tu-estilo-personal/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/trouver-son-style/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kendi-tarzini-bulma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/find-your-personal-style/"/>
+  </url>
+  <url>
+    <loc>https://changeclothes.app/tr/rehberler/kapsul-gardirop/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://changeclothes.app/de/ratgeber/capsule-wardrobe/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://changeclothes.app/es/guias/armario-capsula/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://changeclothes.app/fr/guides/garde-robe-capsule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://changeclothes.app/tr/rehberler/kapsul-gardirop/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://changeclothes.app/guides/capsule-wardrobe/"/>
   </url>
   <url>
     <loc>https://changeclothes.app/support.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://changeclothes.app/privacy_policy.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://changeclothes.app/terms_of_use.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.2</priority>
   </url>
 </urlset>

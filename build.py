@@ -29,7 +29,7 @@ BRAND = "Change Clothes"
 MIN_RATINGS = 10
 INDEXNOW_KEY = "c4a8e2f6b1d9a3c7e5f0b2d8a6c1e4f9"
 TODAY = datetime.date.today().isoformat()
-LANGS = ["en", "de", "es", "fr"]
+LANGS = ["en", "de", "es", "fr", "tr", "pt", "it", "ja"]
 esc = html.escape
 
 
